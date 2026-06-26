@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Legends 地图轮换</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Apex Legends 地图轮换</h1>
+    <p class="subtitle">实时追踪匹配、排位、团队竞技与外卡模式</p>
+    <div class="status-bar">
+      <span id="last-updated">加载中…</span>
+      <span id="refresh-indicator" class="refresh-indicator" hidden>刷新中</span>
+    </div>
+  </header>
+
+  <main id="app" class="app"></main>
+
+  <footer class="site-footer">
+    <p>数据来源 Apex Legends Status · 每 30 秒自动更新 作者Oswaldkk Powered By Cursor, ChatGPT, Vercel, GitHub.</p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
